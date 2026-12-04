@@ -1,0 +1,88 @@
+{
+  "biometric": {
+    "src_ip": "192.168.1.18,192.168.1.32,192.168.1.33,192.168.1.34,192.168.1.35",
+    "n_training_points": 2560,
+    "n_flagged_as_anomaly_in_training": 128,
+    "anomaly_rate_in_training": 0.05,
+    "score_min": -0.0953,
+    "score_max": 0.2108,
+    "score_mean": 0.126,
+    "model_path": "models_v5_tmp/isoforest_biometric.joblib",
+    "feature_columns": [
+      "n_conns",
+      "n_unique_dst",
+      "n_unique_ports",
+      "total_orig_bytes",
+      "total_resp_bytes",
+      "mean_duration",
+      "std_duration",
+      "upload_download_ratio",
+      "proto_tcp_ratio",
+      "proto_udp_ratio",
+      "proto_icmp_ratio",
+      "mean_interval",
+      "n_novel_dst"
+    ],
+    "model_type": "seasonal"
+  },
+  "camera": {
+    "src_ip": "192.168.1.16,192.168.1.27,192.168.1.28,192.168.1.29,192.168.1.31",
+    "n_training_points": 2560,
+    "n_flagged_as_anomaly_in_training": 128,
+    "anomaly_rate_in_training": 0.05,
+    "score_min": -0.1474,
+    "score_max": 0.2341,
+    "score_mean": 0.1447,
+    "model_path": "models_v5_tmp/isoforest_camera.joblib",
+    "feature_columns": [
+      "n_conns",
+      "n_unique_dst",
+      "n_unique_ports",
+      "total_orig_bytes",
+      "total_resp_bytes",
+      "mean_duration",
+      "std_duration",
+      "upload_download_ratio",
+      "proto_tcp_ratio",
+      "proto_udp_ratio",
+      "proto_icmp_ratio",
+      "mean_interval",
+      "n_novel_dst"
+    ],
+    "model_type": "seasonal"
+  },
+  "printer": {
+    "src_ip": "192.168.1.17,192.168.1.24,192.168.1.25,192.168.1.26,192.168.1.30",
+    "n_training_points": 2485,
+    "n_flagged_as_anomaly_in_training": 125,
+    "anomaly_rate_in_training": 0.0503,
+    "score_min": -0.1204,
+    "score_max": 0.2285,
+    "score_mean": 0.1355,
+    "model_path": "models_v5_tmp/isoforest_printer.joblib",
+    "feature_columns": [
+      "n_conns",
+      "n_unique_dst",
+      "n_unique_ports",
+      "total_orig_bytes",
+      "total_resp_bytes",
+      "mean_duration",
+      "std_duration",
+      "upload_download_ratio",
+      "proto_tcp_ratio",
+      "proto_udp_ratio",
+      "proto_icmp_ratio",
+      "mean_interval",
+      "n_novel_dst"
+    ],
+    "model_type": "seasonal"
+  },
+  "_training_period": {
+    "rows_before": 7612,
+    "rows_after": 7605,
+    "attack_windows_excluded": 7,
+    "period_start": "2026-09-21 00:00:00",
+    "period_end": "2026-11-14 10:55:00",
+    "contamination": 0.05
+  }
+}

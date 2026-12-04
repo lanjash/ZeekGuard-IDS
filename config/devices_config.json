@@ -1,0 +1,107 @@
+{
+ "192.168.1.16": {
+  "ct": 107,
+  "nom": "SMD-CAM",
+  "mac": "BC:24:11:47:28:3D",
+  "profil": "Image toutes les 0,2 s · paquets de 1400 octets · nouveau socket toutes les 60 s",
+  "destination": "192.168.1.15 (UDP 5554), requêtes DNS vers 192.168.1.1"
+ },
+ "192.168.1.27": {
+  "ct": 123,
+  "nom": "SMD-CAM-2",
+  "mac": "BC:24:11:0D:B7:75",
+  "profil": "Image toutes les 0,25 s · paquets de 1400 octets · nouveau socket toutes les 60 s",
+  "destination": "192.168.1.15 (UDP 5554), requêtes DNS vers 192.168.1.1"
+ },
+ "192.168.1.28": {
+  "ct": 124,
+  "nom": "SMD-CAM-3",
+  "mac": "BC:24:11:99:8B:E5",
+  "profil": "Image toutes les 0,2 s · paquets de 1200 octets · nouveau socket toutes les 45 s",
+  "destination": "192.168.1.15 (UDP 5554), requêtes DNS vers 192.168.1.1"
+ },
+ "192.168.1.29": {
+  "ct": 125,
+  "nom": "SMD-CAM-4",
+  "mac": "BC:24:11:BB:85:DE",
+  "profil": "Image toutes les 0,15 s · paquets de 1000 octets · nouveau socket toutes les 75 s",
+  "destination": "192.168.1.15 (UDP 5554), requêtes DNS vers 192.168.1.1"
+ },
+ "192.168.1.31": {
+  "ct": 126,
+  "nom": "SMD-CAM-5",
+  "mac": "BC:24:11:AD:44:84",
+  "profil": "Image toutes les 0,3 s · paquets de 1400 octets · nouveau socket toutes les 90 s",
+  "destination": "192.168.1.15 (UDP 5554), requêtes DNS vers 192.168.1.1"
+ },
+ "192.168.1.17": {
+  "ct": 108,
+  "nom": "SMD-IMP",
+  "mac": "BC:24:11:28:DA:C7",
+  "profil": "Silence de 30 à 300 s entre deux tâches · jusqu'à 4096 octets par tâche",
+  "destination": "192.168.1.10 (TCP 9100), interface d'administration (443) de temps en temps"
+ },
+ "192.168.1.24": {
+  "ct": 117,
+  "nom": "SMD-IMP-2",
+  "mac": "BC:24:11:36:A7:63",
+  "profil": "Silence de 20 à 180 s entre deux tâches · jusqu'à 4096 octets par tâche",
+  "destination": "192.168.1.10 (TCP 9100), interface d'administration (443) de temps en temps"
+ },
+ "192.168.1.25": {
+  "ct": 118,
+  "nom": "SMD-IMP-3",
+  "mac": "BC:24:11:FB:9B:E6",
+  "profil": "Silence de 45 à 420 s entre deux tâches · jusqu'à 2048 octets par tâche",
+  "destination": "192.168.1.10 (TCP 9100), interface d'administration (443) de temps en temps"
+ },
+ "192.168.1.26": {
+  "ct": 119,
+  "nom": "SMD-IMP-4",
+  "mac": "BC:24:11:9D:6A:D8",
+  "profil": "Silence de 60 à 480 s entre deux tâches · jusqu'à 8192 octets par tâche",
+  "destination": "192.168.1.10 (TCP 9100), interface d'administration (443) de temps en temps"
+ },
+ "192.168.1.30": {
+  "ct": 120,
+  "nom": "SMD-IMP-5",
+  "mac": "BC:24:11:61:F8:AE",
+  "profil": "Silence de 30 à 240 s entre deux tâches · jusqu'à 6144 octets par tâche",
+  "destination": "192.168.1.10 (TCP 9100), interface d'administration (443) de temps en temps"
+ },
+ "192.168.1.18": {
+  "ct": 109,
+  "nom": "SMD-BIO",
+  "mac": "BC:24:11:FC:FE:33",
+  "profil": "Heartbeat toutes les 15 s · rafales de 2 à 5 en heure de pointe (8, 12, 13 et 18 h UTC)",
+  "destination": "192.168.1.11 (TCP 80)"
+ },
+ "192.168.1.32": {
+  "ct": 127,
+  "nom": "SMD-BIO-2",
+  "mac": "BC:24:11:90:74:D8",
+  "profil": "Heartbeat toutes les 10 s · rafales de 2 à 5 en heure de pointe (8, 12, 13 et 18 h UTC)",
+  "destination": "192.168.1.11 (TCP 80)"
+ },
+ "192.168.1.33": {
+  "ct": 128,
+  "nom": "SMD-BIO-3",
+  "mac": "BC:24:11:7F:5A:C1",
+  "profil": "Heartbeat toutes les 20 s · rafales de 2 à 4 en heure de pointe (8, 12, 13 et 18 h UTC)",
+  "destination": "192.168.1.11 (TCP 80)"
+ },
+ "192.168.1.34": {
+  "ct": 129,
+  "nom": "SMD-BIO-4",
+  "mac": "BC:24:11:4F:E5:76",
+  "profil": "Heartbeat toutes les 25 s · rafales de 3 à 6 en heure de pointe (8, 12, 13 et 18 h UTC)",
+  "destination": "192.168.1.11 (TCP 80)"
+ },
+ "192.168.1.35": {
+  "ct": 130,
+  "nom": "SMD-BIO-5",
+  "mac": "BC:24:11:EF:F9:7F",
+  "profil": "Heartbeat toutes les 30 s · rafales de 2 à 5 en heure de pointe (8, 12, 13 et 18 h UTC)",
+  "destination": "192.168.1.11 (TCP 80)"
+ }
+}

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.log
+*.joblib
+*.tgz
+*.bak*
+*bak-*
+glpi.env
+*state*.json
+*cursor*.json
+live_scores*.csv
+features*.csv
+conn*.log

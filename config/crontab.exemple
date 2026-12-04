@@ -1,0 +1,9 @@
+*/5 * * * * export PATH=/opt/zeek/bin:$PATH && /opt/zeek/bin/zeekctl cron
+*/5 * * * * cd /root && flock -n /tmp/collect.lock python3 collect_features.py --out /root/features_v4.csv --state /root/dest_state_v4.json --done /root/collect_done_v4.txt --since 2026-09-20 >> /root/collect_v4.log 2>&1
+* * * * * cd /root && flock -n /tmp/live.lock python3 live_detect.py --thresholds camera=-0.05,printer=-0.05,biometric=-0.15 >> live.log 2>&1
+@reboot rm -f /opt/zeek/spool/lock; sleep 60; /opt/zeek/bin/zeekctl deploy >> /root/zeek_reboot.log 2>&1
+@reboot sleep 90; systemd-run --unit=dashboard --working-directory=/root python3 /root/dashboard_server.py --host 0.0.0.0 --port 8080
+* * * * * cd /root && flock -n /tmp/live_v5.lock python3 live_detect_v5.py --thresholds camera=-0.05,printer=-0.05,biometric=-0.15 >> live_v5.log 2>&1
+* * * * * cd /root && flock -n /tmp/range.lock python3 range_rule.py >> /root/range_rule.log 2>&1
+* * * * * cd /root && flock -n /tmp/fast.lock python3 fast_rule.py >> /root/fast_rule.log 2>&1
+* * * * * cd /root && flock -n /tmp/glpi.lock sh -c 'for i in 1 2 3 4; do python3 glpi_tickets.py; [ $i -lt 4 ] && sleep 15; done' >> /root/glpi_tickets.log 2>&1

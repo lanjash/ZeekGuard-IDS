@@ -1,0 +1,89 @@
+{
+  "camera": {
+    "src_ip": "192.168.1.16",
+    "n_training_points": 2989,
+    "n_flagged_as_anomaly_in_training": 150,
+    "anomaly_rate_in_training": 0.0502,
+    "score_min": -0.2269,
+    "score_max": 0.226,
+    "score_mean": 0.1658,
+    "model_path": "models_v4/isoforest_camera.joblib",
+    "feature_columns": [
+      "n_conns",
+      "n_unique_dst",
+      "n_unique_ports",
+      "total_orig_bytes",
+      "total_resp_bytes",
+      "mean_duration",
+      "std_duration",
+      "upload_download_ratio",
+      "proto_tcp_ratio",
+      "proto_udp_ratio",
+      "proto_icmp_ratio",
+      "mean_interval",
+      "n_novel_dst"
+    ],
+    "model_type": "seasonal"
+  },
+  "printer": {
+    "src_ip": "192.168.1.17",
+    "n_training_points": 2984,
+    "n_flagged_as_anomaly_in_training": 150,
+    "anomaly_rate_in_training": 0.0503,
+    "score_min": -0.1261,
+    "score_max": 0.2421,
+    "score_mean": 0.1548,
+    "model_path": "models_v4/isoforest_printer.joblib",
+    "feature_columns": [
+      "n_conns",
+      "n_unique_dst",
+      "n_unique_ports",
+      "total_orig_bytes",
+      "total_resp_bytes",
+      "mean_duration",
+      "std_duration",
+      "upload_download_ratio",
+      "proto_tcp_ratio",
+      "proto_udp_ratio",
+      "proto_icmp_ratio",
+      "mean_interval",
+      "n_novel_dst"
+    ],
+    "model_type": "seasonal"
+  },
+  "biometric": {
+    "src_ip": "192.168.1.18",
+    "n_training_points": 2989,
+    "n_flagged_as_anomaly_in_training": 150,
+    "anomaly_rate_in_training": 0.0502,
+    "score_min": -0.1797,
+    "score_max": 0.2064,
+    "score_mean": 0.1325,
+    "model_path": "models_v4/isoforest_biometric.joblib",
+    "feature_columns": [
+      "n_conns",
+      "n_unique_dst",
+      "n_unique_ports",
+      "total_orig_bytes",
+      "total_resp_bytes",
+      "mean_duration",
+      "std_duration",
+      "upload_download_ratio",
+      "proto_tcp_ratio",
+      "proto_udp_ratio",
+      "proto_icmp_ratio",
+      "mean_interval",
+      "n_novel_dst"
+    ],
+    "model_type": "seasonal"
+  },
+  "_training_period": {
+    "rows_before": 17387,
+    "warmup_hours": 24.0,
+    "rows_after": 8967,
+    "attack_windows_excluded": 16,
+    "period_start": "2026-09-21 00:00:00",
+    "period_end": "2026-10-01 10:40:00",
+    "contamination": 0.05
+  }
+}

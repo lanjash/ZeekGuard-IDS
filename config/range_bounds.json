@@ -1,0 +1,46 @@
+{
+ "factor": 3.0,
+ "calibrated_at": "2026-11-14 15:30:28",
+ "normal_windows": 67774,
+ "ref_quantile": 0.995,
+ "bounds": {
+  "192.168.1.16": {
+   "n_conns": 45.0,
+   "n_unique_dst": 6.0,
+   "n_unique_ports": 9.0,
+   "total_orig_bytes": 6287880.0
+  },
+  "192.168.1.17": {
+   "n_conns": 9.0,
+   "n_unique_dst": 3.0,
+   "n_unique_ports": 6.0,
+   "total_orig_bytes": 24576.0
+  },
+  "192.168.1.18": {
+   "n_conns": 183.0,
+   "n_unique_dst": 3.0,
+   "n_unique_ports": 3.0,
+   "total_orig_bytes": 15189.0
+  }
+ },
+ "ref": {
+  "192.168.1.16": {
+   "n_conns": 15.0,
+   "n_unique_dst": 2.0,
+   "n_unique_ports": 3.0,
+   "total_orig_bytes": 2095960.0
+  },
+  "192.168.1.17": {
+   "n_conns": 3.0,
+   "n_unique_dst": 1.0,
+   "n_unique_ports": 2.0,
+   "total_orig_bytes": 8192.0
+  },
+  "192.168.1.18": {
+   "n_conns": 61.0,
+   "n_unique_dst": 1.0,
+   "n_unique_ports": 1.0,
+   "total_orig_bytes": 5063.0
+  }
+ }
+}
