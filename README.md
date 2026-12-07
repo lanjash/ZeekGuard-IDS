@@ -1,10 +1,9 @@
 
 > Détection d'intrusion **non supervisée** pour objets connectés : Zeek + Isolation Forest saisonnier, complétés par une règle de plage, une détection rapide et la création automatique de tickets GLPI.
 
-Projet de fin d'études, Master 2 Cybersécurité et Objets connectés (ENI, Antananarivo). Ce dépôt sert à **reprendre le travail** : il décrit l'état du projet, ce qui a été mesuré, ce qui a échoué et ce qu'il reste à faire.
+Projet de fin d'études, Master 2 Cybersécurité et Objets connectés . Ce dépôt sert à **reprendre le travail** : il décrit l'état du projet, ce qui a été mesuré, ce qui a échoué et ce qu'il reste à faire.
 
 - **Dernière mise à jour de ce document : 26 novembre 2026.**
-- Les valeurs entre crochets `[à compléter]` ne sont pas connues du dépôt et doivent être renseignées.
 
 ---
 
